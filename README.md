@@ -144,6 +144,156 @@ Sales Data Analysis/
 | [Web](./Web/) | Project website and web development files |
 ---
 
+---
+
+## 📊 9. Dataset Information
+
+### Dataset Overview
+
+The project uses a sales dataset containing information about customer orders, products, sales territories, shipping methods, and financial transactions.
+
+| Dataset Information | Details |
+|---|---|
+| Dataset Name | Sales Dataset |
+| File Format | Excel (.xlsx) |
+| Data Type | Structured Sales Data |
+| Main Subject | Sales and Business Performance |
+| Date Range | 2011 – 2014 |
+| Main Data Areas | Orders, Customers, Products, Territories, Shipping |
+
+### Main Dataset Fields
+
+| Field | Description |
+|---|---|
+| OrderDetailID | Unique order detail identifier |
+| OrderID | Order identifier |
+| OrderDate | Order date |
+| DueDate | Expected delivery date |
+| ShipDate | Shipping date |
+| Status | Order status |
+| CustomerID | Customer identifier |
+| SalesPersonID | Salesperson identifier |
+| Territory | Sales territory |
+| TerritoryGroup | Territory group |
+| ShipMethod | Shipping method |
+| ProductID | Product identifier |
+| Product | Product name |
+| ProductCategory | Product category |
+| ProductSubCategory | Product subcategory |
+| OrderQty | Ordered quantity |
+| UnitPrice | Product unit price |
+| TaxAmt | Tax amount |
+| Freight | Shipping cost |
+
+---
+
+## 🧹 10. Data Cleaning & Preparation
+
+Data preparation is an important stage of the project to ensure data quality and consistency before performing the analysis.
+
+The preparation process includes:
+
+- Checking missing and NULL values.
+- Identifying duplicate records.
+- Reviewing and correcting data types.
+- Standardizing categorical values.
+- Checking date columns and date formats.
+- Reviewing numerical columns.
+- Preparing the data for analysis and visualization.
+
+The cleaned data is then used across Excel, SQL, Python, and Power BI.
+
+---
+
+## 🔍 11. Key Insights
+
+The project aims to identify important business insights through sales data analysis, including:
+
+- Identifying the highest-performing sales territories.
+- Discovering the best-selling products.
+- Comparing sales performance across product categories.
+- Analyzing order statuses and identifying lost or cancelled sales.
+- Understanding sales trends over time.
+- Evaluating product quantities and customer order behavior.
+- Comparing the contribution of different territories to total sales.
+
+Detailed numerical findings will be presented through the Power BI dashboards.
+
+---
+
+## 💡 12. Business Recommendations
+
+Based on the analysis, the project aims to provide business recommendations such as:
+
+1. Focus on high-performing products and categories.
+2. Improve sales strategies in territories with lower performance.
+3. Investigate cancelled and rejected orders to reduce potential sales losses.
+4. Improve inventory planning based on product demand.
+5. Monitor shipping performance and delivery delays.
+6. Use sales trends to support future business planning.
+
+---
+
+## 🧰 13. Tools & Technologies
+
+Different tools are used throughout the project, with each one contributing to a specific part of the analysis.
+
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel | Data exploration, analysis, and reporting |
+| SQL Server | Database management and SQL queries |
+| Python | Exploratory Data Analysis (EDA) and visualization |
+| Power BI | Interactive dashboards and business insights |
+| HTML | Website structure |
+| CSS | Website styling and responsive design |
+| JavaScript | Website functionality |
+
+---
+
+## 🌐 14. Project Website
+
+The project includes a website to present the project information and its deliverables.
+
+**Live Website:**
+
+🔗 https://depi-sales-analytics.vercel.app/
+
+**GitHub Repository:**
+
+🔗 https://github.com/engineera273-alt/Sales-Data-Analysis
+
+---
+
+## 🖼️ 15. Power BI Dashboard Screenshots
+
+The project includes three Power BI dashboard pages designed to present sales performance and business insights.
+
+### Dashboard Page 1
+Sales Overview
+
+### Dashboard Page 2
+Product Analysis
+
+### Dashboard Page 3
+Regional & Sales Analysis
+
+Screenshots of the dashboard pages will be added to the repository to showcase the visual results of the project.
+
+---
+
+## ⚙️ 16. Requirements
+
+The following tools are required to access and work with the project:
+
+- Microsoft Excel
+- SQL Server
+- Python 3.x
+- Jupyter Notebook
+- Power BI Desktop
+- Modern Web Browser
+
+---
+
 <p align="center">
   <strong>Sales Data Analysis Project</strong>
   <br>

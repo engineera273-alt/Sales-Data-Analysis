@@ -274,11 +274,12 @@ Sales Overview
 
 ### Dashboard Page 2
 Product Analysis
+![Product Analysis Dashboard](Power%20Bi/dashboard-page2.png)
 
 ### Dashboard Page 3
 Regional & Sales Analysis
+![Regional and Sales Analysis Dashboard](Power%20Bi/dashboard-page3.png)
 
-Screenshots of the dashboard pages will be added to the repository to showcase the visual results of the project.
 
 ---
 

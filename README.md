@@ -270,6 +270,7 @@ The project includes three Power BI dashboard pages designed to present sales pe
 
 ### Dashboard Page 1
 Sales Overview
+![Sales Overview Dashboard](Power%20Bi/dashboard-page1.png)
 
 ### Dashboard Page 2
 Product Analysis

@@ -127,6 +127,8 @@ Sales Data Analysis/
 │
 ├── 📁 Web/
 │   └── Project Website Files
+├── 📁 Dataset/
+│   └── Sales Dataset (Sales.csv)
 │
 └── 📄 README.md
 ```
@@ -142,6 +144,7 @@ Sales Data Analysis/
 | [Report-sales-analysis](./Report-sales-analysis/) | Project documentation and final report |
 | [Sql](./Sql/) | SQL queries and database analysis |
 | [Web](./Web/) | Project website and web development files |
+| [Dataset](https://github.com/engineera273-alt/Sales-Data-Analysis/blob/main/Dataset) | Sales dataset used in the project (`Sales.csv`) |
 ---
 
 ---

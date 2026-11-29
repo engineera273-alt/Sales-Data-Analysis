@@ -94,7 +94,9 @@ The project focuses on the following KPIs:
 
 ---
 
+## 🎓 7. Instructor
 
+**Kareem Bakli**
 
 ---
 
@@ -270,7 +272,7 @@ The cleaned data is used consistently across Excel, SQL, Python, and Power BI, a
 
 ## 🖼️ 16. Power BI Dashboard
 
-The Power BI report contains an intro page, four main analysis pages, a tooltip page, and a drill-through page.
+The Power BI report contains three main analysis pages: Overview, Product Analysis, and Territory Analysis.
 
 ### Page 1 – Overview
 ![Overview Dashboard](Power%20Bi/dashboard-page1.png)
@@ -294,11 +296,6 @@ The Power BI report contains an intro page, four main analysis pages, a tooltip 
 
 ---
 
-## 🎓 18. Instructor
-
-**Kareem Bakli**
-
----
 
 <p align="center">
   <strong>Sales Data Analysis Project</strong>

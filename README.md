@@ -281,8 +281,6 @@ The Power BI report contains an intro page, four main analysis pages, a tooltip 
 ### Page 3 – Territory Analysis
 ![Territory Analysis Dashboard](Power%20Bi/dashboard-page3.png)
 
-### Page 4 – Sales Analysis
-![Sales Analysis Dashboard](Power%20Bi/dashboard-page4.png)
 
 ---
 

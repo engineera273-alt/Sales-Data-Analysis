@@ -94,9 +94,7 @@ The project focuses on the following KPIs:
 
 ---
 
-## 🎓 7. Instructor
 
-**Kareem Bakli**
 
 ---
 
@@ -148,18 +146,24 @@ Sales Data Analysis/
 
 ## 📊 9. Dataset Information
 
-### Dataset Overview
-
-The project uses a sales dataset containing information about customer orders, products, sales territories, shipping methods, and financial transactions.
+The project uses a sales dataset (structure similar to Microsoft's AdventureWorks sample) containing customer orders, products, sales territories, shipping and financial data.
 
 | Dataset Information | Details |
 |---|---|
-| Dataset Name | Sales Dataset |
 | File Format | Excel (.xlsx) |
-| Data Type | Structured Sales Data |
-| Main Subject | Sales and Business Performance |
-| Date Range | 2011 – 2014 |
-| Main Data Areas | Orders, Customers, Products, Territories, Shipping |
+| Date Range | 31 May 2011 – 1 May 2014 |
+| Rows (order lines) | 23,603 |
+| Orders | 1,465 |
+| Customers | 294 |
+| Products | 250 (4 categories, 33 sub-categories) |
+| Sales Territories | 8 (3 groups: North America, Europe, Pacific) |
+
+> Note: 2011 (from 31 May) and 2014 (until 1 May) are partial years, so yearly totals for these two years are not directly comparable with 2012 and 2013.
+
+### Data Model (Star Schema)
+
+- **Fact table:** `Fact_Sales`
+- **Dimension tables:** `Dim_Calendar`, `Dim_Customer`, `Dim_Product`, `Dim_SalesPerson`, `Dim_Status`, `Dim_Territory`
 
 ### Main Dataset Fields
 
@@ -187,56 +191,64 @@ The project uses a sales dataset containing information about customer orders, p
 
 ---
 
-## 🧹 10. Data Cleaning & Preparation
+## 🧹 10. Data Quality Checks
 
-Data preparation is an important stage of the project to ensure data quality and consistency before performing the analysis.
+The following checks were performed on the dataset before analysis:
 
-The preparation process includes:
+| Check | Result |
+|---|---|
+| Missing / NULL values | 0 |
+| Duplicate records | 0 |
+| ShipDate earlier than OrderDate | 0 |
+| ShipDate later than DueDate | 0 |
+| Zero or negative quantities | 0 |
+| Zero or negative unit prices | 0 |
 
-- Checking missing and NULL values.
-- Identifying duplicate records.
-- Reviewing and correcting data types.
-- Standardizing categorical values.
-- Checking date columns and date formats.
-- Reviewing numerical columns.
-- Preparing the data for analysis and visualization.
-
-The cleaned data is then used across Excel, SQL, Python, and Power BI.
-
----
-
-## 🔍 11. Key Insights
-
-The project aims to identify important business insights through sales data analysis, including:
-
-- Identifying the highest-performing sales territories.
-- Discovering the best-selling products.
-- Comparing sales performance across product categories.
-- Analyzing order statuses and identifying lost or cancelled sales.
-- Understanding sales trends over time.
-- Evaluating product quantities and customer order behavior.
-- Comparing the contribution of different territories to total sales.
-
-Detailed numerical findings will be presented through the Power BI dashboards.
+The cleaned data is used consistently across Excel, SQL, Python, and Power BI, and a `LineSales` field (OrderQty × UnitPrice) is used to calculate sales.
 
 ---
 
-## 💡 12. Business Recommendations
+## 📈 11. KPI Definitions
 
-Based on the analysis, the project aims to provide business recommendations such as:
-
-1. Focus on high-performing products and categories.
-2. Improve sales strategies in territories with lower performance.
-3. Investigate cancelled and rejected orders to reduce potential sales losses.
-4. Improve inventory planning based on product demand.
-5. Monitor shipping performance and delivery delays.
-6. Use sales trends to support future business planning.
+| KPI | Definition | Value |
+|---|---|---|
+| Total Sales | Σ (OrderQty × UnitPrice) | $30,306,750 |
+| Lost Sales | Sales of orders with status Cancelled or Rejected | $5,892,397 |
+| Valid Sales | Total Sales − Lost Sales | $24,414,353 |
+| Lost Sales % | Lost Sales ÷ Total Sales | 19.4% |
+| Valid Orders | Distinct orders that are not Cancelled or Rejected | 1,211 |
+| Avg. Order Value | Valid Sales ÷ Valid Orders | $20,160 |
+| Total Quantity | Σ OrderQty | 85,866 units |
+| Sales per Unit | Total Sales ÷ Total Quantity | $352.95 |
 
 ---
 
-## 🧰 13. Tools & Technologies
+## 🔍 12. Key Insights
 
-Different tools are used throughout the project, with each one contributing to a specific part of the analysis.
+1. **Total Sales: $30.31M** across 1,465 orders. **Valid Sales: $24.41M** from 1,211 valid orders.
+2. **Lost Sales: $5.89M = 19.4% of total sales** (Cancelled $3.31M + Rejected $2.58M).
+3. **Top territory: Canada with $10.64M (35.1%)**. Canada and Northwest together generate 55.5% of all sales.
+4. **North America contributes 58.3%** of sales, Europe 36.3%, and Pacific 5.4%.
+5. **Bikes generate 80.6% of sales** but only 32.5% of units sold. Clothing represents 30.7% of units but only 2.5% of sales.
+6. **Top sub-categories:** Road Bikes (30.3%), Mountain Bikes (28.3%), and Touring Bikes (22.1%).
+7. **Best-selling product by value:** Mountain-200 Black, 38 ($1.37M, 4.5% of total sales).
+8. **Growth:** sales increased by **86.3% from 2012 ($7.72M) to 2013 ($14.38M)**. Peak months were June–July 2013 and March 2014.
+9. **Lost-sales rate by territory:** highest in Australia (26.7%), Southwest (25.3%), Northwest and United Kingdom (23.1%); lowest in Canada (14.2%).
+10. **Central territory** is an outlier: only 3 orders ($33.9K), almost all cancelled.
+
+---
+
+## 💡 13. Business Recommendations
+
+1. **Protect the Bikes category** (80.6% of sales): keep stock and promotions focused on Road, Mountain, and Touring bikes.
+2. **Reduce order cancellation and rejection** (19.4% = $5.89M): investigate the causes first in Australia (26.7%), Southwest (25.3%), Northwest and the UK (23.1%).
+3. **Replicate Canada's process** (14.2% lost sales vs 19.4% overall) in weaker territories.
+4. **Grow Clothing and Accessories:** they make up 43.8% of units but only 3.4% of sales, so bundling them with bike sales is an opportunity.
+5. **Develop Germany, Australia, and Southwest** (together 14.8% of sales) to reduce the dependence on Canada and Northwest.
+
+---
+
+## 🧰 14. Tools & Technologies
 
 | Tool | Purpose |
 |---|---|
@@ -244,55 +256,49 @@ Different tools are used throughout the project, with each one contributing to a
 | SQL Server | Database management and SQL queries |
 | Python | Exploratory Data Analysis (EDA) and visualization |
 | Power BI | Interactive dashboards and business insights |
-| HTML | Website structure |
-| CSS | Website styling and responsive design |
-| JavaScript | Website functionality |
+| HTML / CSS / JavaScript | Project website |
 
 ---
 
-## 🌐 14. Project Website
+## 🌐 15. Project Website
 
-The project includes a website to present the project information and its deliverables.
+🔗 **Live Website:** https://depi-sales-analytics.vercel.app/
 
-**Live Website:**
-
-🔗 https://depi-sales-analytics.vercel.app/
-
-**GitHub Repository:**
-
-🔗 https://github.com/engineera273-alt/Sales-Data-Analysis
+🔗 **GitHub Repository:** https://github.com/engineera273-alt/Sales-Data-Analysis
 
 ---
 
-## 🖼️ 15. Power BI Dashboard Screenshots
+## 🖼️ 16. Power BI Dashboard
 
-The project includes three Power BI dashboard pages designed to present sales performance and business insights.
+The Power BI report contains an intro page, four main analysis pages, a tooltip page, and a drill-through page.
 
-### Dashboard Page 1
-Sales Overview
-![Sales Overview Dashboard](Power%20Bi/dashboard-page1.png)
+### Page 1 – Overview
+![Overview Dashboard](Power%20Bi/dashboard-page1.png)
 
-### Dashboard Page 2
-Product Analysis
+### Page 2 – Product Analysis
 ![Product Analysis Dashboard](Power%20Bi/dashboard-page2.png)
 
-### Dashboard Page 3
-Regional & Sales Analysis
-![Regional and Sales Analysis Dashboard](Power%20Bi/dashboard-page3.png)
+### Page 3 – Territory Analysis
+![Territory Analysis Dashboard](Power%20Bi/dashboard-page3.png)
 
+### Page 4 – Sales Analysis
+![Sales Analysis Dashboard](Power%20Bi/dashboard-page4.png)
 
 ---
 
-## ⚙️ 16. Requirements
-
-The following tools are required to access and work with the project:
+## ⚙️ 17. Requirements
 
 - Microsoft Excel
 - SQL Server
-- Python 3.x
-- Jupyter Notebook
+- Python 3.x and Jupyter Notebook
 - Power BI Desktop
-- Modern Web Browser
+- A modern web browser
+
+---
+
+## 🎓 18. Instructor
+
+**Kareem Bakli**
 
 ---
 

@@ -145,7 +145,7 @@ Sales Data Analysis/
 | [Report-sales-analysis](./Report-sales-analysis/) | Project documentation and final report |
 | [Sql](./Sql/) | SQL queries and database analysis |
 | [Web](./Web/) | Project website and web development files |
-| [Dataset](./Data Set/) | Sales dataset used in the project (`Sales.csv`) |
+| [Data Set](./Data%20Set/) | Original datasets used for the sales data analysis project |
 ---
 
 ---

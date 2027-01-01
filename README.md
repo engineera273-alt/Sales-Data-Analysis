@@ -146,7 +146,7 @@ Sales Data Analysis/
 | [Sql](./Sql/) | SQL queries and database analysis |
 | [Web](./Web/) | Project website and web development files |
 | [Data Set](./Data%20Set/) | Original datasets used for the sales data analysis project |
-| [Presentation](./Presentation/) | Project presentation slides and demo video ([View Presentation & Video](https://drive.google.com/drive/folders/1JES6wSIZPV-oSc6Q5x0GL6YkB8FfNMIH)) |
+| [Presentation-video](./Presentation/) | Project presentation slides and demo video ([View Presentation & Video](https://drive.google.com/drive/folders/1JES6wSIZPV-oSc6Q5x0GL6YkB8FfNMIH)) |
 ---
 
 ---
